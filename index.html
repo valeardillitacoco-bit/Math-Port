@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Costos de Importación</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <h1>Calculadora de Costos de Importación</h1>
+    <div id="calculadora">
+        <fieldset>
+            <legend>Variables de Entrada</legend>
+            
+            <label for="cantidad">Cantidad:</label>
+            <input type="number" id="cantidad" value="1" min="1"><br>
+
+            <label for="precioUnitario">Precio Unitario (USD):</label>
+            <input type="number" id="precioUnitario" value="100" min="0"><br>
+            
+            <label for="fletesInternos">Fletes internos (USD):</label>
+            <input type="number" id="fletesInternos" value="50" min="0"><br>
+            
+            <label for="gastosLogisticos">Gastos Logísticos (USD):</label>
+            <input type="number" id="gastosLogisticos" value="20" min="0"><br>
+
+            <label for="gastosEmbarque">Gastos de embarque (USD):</label>
+            <input type="number" id="gastosEmbarque" value="30" min="0"><br>
+
+            <label for="fleteInternacional">Flete Internacional (USD):</label>
+            <input type="number" id="fleteInternacional" value="200" min="0"><br>
+
+            <label for="arancel">Arancel (%):</label>
+            <input type="number" id="arancel" value="6" min="0" step="0.01"><br>
+            
+            <label for="iva">IVA (%):</label>
+            <input type="number" id="iva" value="19" min="0" step="0.01"><br>
+
+            <label for="costoAgenciamientoAduanero">Costo de agenciamiento aduanero (%):</label>
+            <input type="number" id="costoAgenciamientoAduanero" value="1.5" min="0" step="0.01"><br>
+            
+            <label for="bodegajePuerto">Bodegaje en puerto (USD):</label>
+            <input type="number" id="bodegajePuerto" value="15" min="0"><br>
+
+            <label for="transporteInterno">Transporte interno (USD):</label>
+            <input type="number" id="transporteInterno" value="40" min="0"><br>
+            
+            <label for="gastosAdministrativos">Gastos Administrativos (%):</label>
+            <input type="number" id="gastosAdministrativos" value="2" min="0" step="0.01"><br>
+            
+            <button onclick="calcularCostos()">Calcular Costos</button>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Resultados</legend>
+            <p>Valor FOB: <span id="valorFOB">0.00</span> USD</p>
+            <p>Valor CIF: <span id="valorCIF">0.00</span> USD</p>
+            <p>Total Tributos Aduaneros: <span id="totalTributosAduaneros">0.00</span> USD</p>
+            <p>Costo Total de la Importación: <span id="costoTotalImportacion">0.00</span> USD</p>
+            <p>Costo Unitario Final: <span id="costoUnitarioFinal">0.00</span> USD</p>
+            </fieldset>
+    </div>
+    
+    <script src="app.js"></script> 
+</body>
+</html>
